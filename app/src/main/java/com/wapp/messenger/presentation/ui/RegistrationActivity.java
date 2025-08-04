@@ -11,9 +11,11 @@ import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
 import com.wapp.messenger.R;
+import com.wapp.messenger.presentation.ui.viewholder.RegistrationViewHolder;
 
 public class RegistrationActivity extends AppCompatActivity {
 
+    private RegistrationViewHolder viewHolder;
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -24,6 +26,14 @@ public class RegistrationActivity extends AppCompatActivity {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
             return insets;
         });
+
+        viewHolder.setOnClickListenerButton(new Runnable() {
+            @Override
+            public void run() {
+                startActivity(UserActivity.newIntent(RegistrationActivity.this));
+            }
+        });
+
     }
 
     public static Intent newIntent(Context context) {

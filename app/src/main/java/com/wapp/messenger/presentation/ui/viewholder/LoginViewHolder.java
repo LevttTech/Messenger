@@ -32,15 +32,15 @@ public class LoginViewHolder {
             }
         });
     }
-    public void setButtonLoginListener(Context context, Runnable click) {
+    public void setButtonLoginListener(Runnable click) {
         setClickListener(buttonLogin, click);
     }
 
-    public void setRegistrationViewListener(Context context, Runnable click) {
+    public void setRegistrationViewListener(Runnable click) {
         setClickListener(textViewRegistration, click);
     }
 
-    public void setForgotPasswordViewListener(Context context, Runnable click) {
+    public void setForgotPasswordViewListener(Runnable click) {
         setClickListener(textViewPassword, click);
     }
 
