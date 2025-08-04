@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "465263053019",
+    "project_id": "messenger-5d79a",
+    "storage_bucket": "messenger-5d79a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:465263053019:android:97aeca3e50128d1c8564fe",
+        "android_client_info": {
+          "package_name": "com.wapp.messenger"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJQ9rErnXRVmMntfTJN7y7DfsWevouEm0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

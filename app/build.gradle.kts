@@ -1,5 +1,6 @@
 plugins {
     alias(libs.plugins.android.application)
+    id("com.google.gms.google-services")
 }
 
 android {
@@ -32,7 +33,11 @@ android {
 }
 
 dependencies {
+    implementation(platform("com.google.firebase:firebase-bom:34.0.0"))
 
+    // Declare the dependency for the Cloud Firestore library
+    implementation("com.google.firebase:firebase-auth")
+    // When using the BoM, you don't specify versions in Firebase library dependencies
     implementation(libs.appcompat)
     implementation(libs.material)
     implementation(libs.activity)
