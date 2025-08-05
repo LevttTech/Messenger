@@ -1,6 +1,5 @@
 package com.wapp.messenger.presentation.ui.viewholder;
 
-import android.content.Context;
 import android.view.View;
 import android.widget.Button;
 import android.widget.EditText;
@@ -27,7 +26,7 @@ public class RegistrationViewHolder {
         buttonSignUp = root.findViewById(R.id.buttonSignUp);
     }
 
-    public void setOnClickListenerButton(Runnable click) {
+    public void setButtonSignUpListener(Runnable click) {
         buttonSignUp.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {

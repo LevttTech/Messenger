@@ -1,11 +1,14 @@
 package com.wapp.messenger.presentation.ui;
 
+import android.content.Context;
+import android.content.Intent;
 import android.os.Bundle;
 
 import androidx.appcompat.app.AppCompatActivity;
 
 import com.wapp.messenger.R;
 import com.wapp.messenger.presentation.ui.viewholder.LoginViewHolder;
+import com.wapp.messenger.presentation.ui.viewholder.ResetPasswordViewHolder;
 
 public class LoginActivity extends AppCompatActivity {
     LoginViewHolder viewHolder;
@@ -33,10 +36,11 @@ public class LoginActivity extends AppCompatActivity {
         viewHolder.setForgotPasswordViewListener(new Runnable() {
             @Override
             public void run() {
-                //TODO
+                startActivity(ResetPasswordActivity.newIntent(LoginActivity.this,"abc"));
             }
         });
     }
+
     private void initLoginViewHolder() {
         viewHolder = new LoginViewHolder(findViewById(R.id.main));
     }

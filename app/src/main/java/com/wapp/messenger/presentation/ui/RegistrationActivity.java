@@ -26,16 +26,17 @@ public class RegistrationActivity extends AppCompatActivity {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
             return insets;
         });
-
-        viewHolder.setOnClickListenerButton(new Runnable() {
+        viewHolder.setButtonSignUpListener(new Runnable() {
             @Override
             public void run() {
                 startActivity(UserActivity.newIntent(RegistrationActivity.this));
             }
         });
-
     }
 
+    private void initViewHolder() {
+        viewHolder = new RegistrationViewHolder(findViewById(R.id.main));
+    }
     public static Intent newIntent(Context context) {
         return new Intent(context, RegistrationActivity.class);
     }
