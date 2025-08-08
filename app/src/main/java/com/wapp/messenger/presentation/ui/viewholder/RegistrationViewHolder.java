@@ -25,7 +25,53 @@ public class RegistrationViewHolder {
         editTextPasswordRegistration = root.findViewById(R.id.editTextPasswordRegistration);
         buttonSignUp = root.findViewById(R.id.buttonSignUp);
     }
+    public String getEmailInput() {
+        return editTextEmailRegistration.getText().toString();
+    }
 
+    public String getPasswordInput() {
+        return editTextPasswordRegistration.getText().toString();
+    }
+
+    public String getNameInput() {
+        return editTextName.getText().toString();
+    }
+
+    public String getLastNameInput() {
+        return editTextLastName.getText().toString();
+    }
+
+    public String getAgeInput() {
+        return editTextAge.getText().toString();
+    }
+
+    public void setButtonText(String text) {
+        buttonSignUp.setText(text);
+    }
+
+    public void setTitleText(String text) {
+        textViewRegistrationTitle.setText(text);
+    }
+
+    public void setEmailError(String error) {
+        editTextEmailRegistration.setError(error);
+    }
+
+    public void setPasswordError(String error) {
+        editTextPasswordRegistration.setError(error);
+    }
+
+    public void setNameError(String error) {
+        editTextName.setError(error);
+    }
+
+    public void setLastNameError(String error) {
+        editTextLastName.setError(error);
+    }
+
+    public void setAgeError(String error) {
+        editTextAge.setError(error);
+    }
     public void setButtonSignUpListener(Runnable click) {
         buttonSignUp.setOnClickListener(new View.OnClickListener() {
             @Override

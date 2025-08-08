@@ -17,6 +17,7 @@ import com.wapp.messenger.presentation.ui.viewholder.ResetPasswordViewHolder;
 public class ResetPasswordActivity extends AppCompatActivity {
     private static final String EXTRA_EMAIL="EXTRA_EMAIL";
     private ResetPasswordViewHolder viewHolder;
+    private String email;
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -28,7 +29,8 @@ public class ResetPasswordActivity extends AppCompatActivity {
             return insets;
         });
         initViewHolder();
-
+        email = getIntent().getStringExtra(EXTRA_EMAIL);
+        viewHolder.setEmail(email);
         viewHolder.setButtonResetPasswordListener(new Runnable() {
             @Override
             public void run() {

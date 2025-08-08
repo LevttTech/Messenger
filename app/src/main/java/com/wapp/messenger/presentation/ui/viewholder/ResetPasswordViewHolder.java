@@ -1,5 +1,6 @@
 package com.wapp.messenger.presentation.ui.viewholder;
 
+import android.util.Log;
 import android.view.View;
 import android.widget.Button;
 import android.widget.EditText;
@@ -21,11 +22,15 @@ public class ResetPasswordViewHolder {
         view.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
+                Log.d("VH",editTextForgotPassword.getText().toString());
                 click.run();
             }
         });
     }
     public void setButtonResetPasswordListener(Runnable click) {
         setOnClickListener(buttonResetPassword, click);
+    }
+    public void setEmail(String email) {
+        editTextForgotPassword.setText(email.trim());
     }
 }

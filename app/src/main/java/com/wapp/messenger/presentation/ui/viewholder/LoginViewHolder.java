@@ -24,24 +24,73 @@ public class LoginViewHolder {
         buttonLogin = rootView.findViewById(R.id.buttonLogin);
     }
 
-    private void setClickListener(View view, Runnable click) {
-        view.setOnClickListener(new View.OnClickListener() {
+    public String getEmailInput() {
+        return editTextEmail.getText().toString();
+    }
+
+    public String getPasswordInput() {
+        return editTextPassword.getText().toString();
+    }
+
+    public void setButtonText(String text) {
+        buttonLogin.setText(text);
+    }
+
+    public void setTitleText(String text) {
+        textViewTitle.setText(text);
+    }
+
+    public void setErrorMessage(String message) {
+        textViewPassword.setText(message);
+    }
+
+    public void setRegistrationText(String text) {
+        textViewRegistration.setText(text);
+    }
+
+    public void setButtonLoginListener(Runnable click) {
+        buttonLogin.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
                 click.run();
             }
         });
     }
-    public void setButtonLoginListener(Runnable click) {
-        setClickListener(buttonLogin, click);
-    }
 
     public void setRegistrationViewListener(Runnable click) {
-        setClickListener(textViewRegistration, click);
+        textViewRegistration.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                click.run();
+            }
+        });
     }
 
     public void setForgotPasswordViewListener(Runnable click) {
-        setClickListener(textViewPassword, click);
+        textViewPassword.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+
+            }
+        });
+    }
+
+    public void setEditTextEmailListener(Runnable click) {
+        editTextEmail.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                click.run();
+            }
+        });
+    }
+
+    public void setEditTextPasswordListener(Runnable click) {
+        editTextPassword.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                click.run();
+            }
+        });
     }
 
 }
